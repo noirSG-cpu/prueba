@@ -1,7 +1,7 @@
-#Mi primera chamba
+# Mi primera chamba
 
 Este repositorio contiene una prueba de Git y GitHub, ademas de un curriculum
 
-##Contenido
+## Contenido
 
-Mi pepino
+- Mi pepino
